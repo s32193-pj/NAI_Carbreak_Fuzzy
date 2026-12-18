@@ -1,0 +1,21 @@
+Epoch 1/10
+782/782 - 2s - 3ms/step - accuracy: 0.7567 - loss: 0.5082
+Epoch 2/10
+782/782 - 1s - 2ms/step - accuracy: 0.8830 - loss: 0.2854
+Epoch 3/10
+782/782 - 1s - 2ms/step - accuracy: 0.9077 - loss: 0.2324
+Epoch 4/10
+782/782 - 1s - 2ms/step - accuracy: 0.9226 - loss: 0.2007
+Epoch 5/10
+782/782 - 1s - 2ms/step - accuracy: 0.9328 - loss: 0.1777
+Epoch 6/10
+782/782 - 1s - 2ms/step - accuracy: 0.9414 - loss: 0.1599
+Epoch 7/10
+782/782 - 1s - 2ms/step - accuracy: 0.9486 - loss: 0.1455
+Epoch 8/10
+782/782 - 1s - 2ms/step - accuracy: 0.9534 - loss: 0.1335
+Epoch 9/10
+782/782 - 1s - 2ms/step - accuracy: 0.9583 - loss: 0.1232
+Epoch 10/10
+782/782 - 1s - 2ms/step - accuracy: 0.9618 - loss: 0.1141
+Test accuracy: 0.856

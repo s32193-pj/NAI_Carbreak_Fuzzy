@@ -1,0 +1,42 @@
+Epoch 1/10
+938/938 - 4s - 4ms/step - accuracy: 0.4238 - loss: 1.4540
+Epoch 2/10
+938/938 - 3s - 3ms/step - accuracy: 0.5181 - loss: 1.2599
+Epoch 3/10
+938/938 - 3s - 3ms/step - accuracy: 0.5542 - loss: 1.1763
+Epoch 4/10
+938/938 - 3s - 3ms/step - accuracy: 0.5754 - loss: 1.1250
+Epoch 5/10
+938/938 - 3s - 3ms/step - accuracy: 0.5912 - loss: 1.0882
+Epoch 6/10
+938/938 - 3s - 3ms/step - accuracy: 0.6039 - loss: 1.0587
+Epoch 7/10
+938/938 - 3s - 3ms/step - accuracy: 0.6139 - loss: 1.0341
+Epoch 8/10
+938/938 - 3s - 3ms/step - accuracy: 0.6224 - loss: 1.0124
+Epoch 9/10
+938/938 - 3s - 3ms/step - accuracy: 0.6285 - loss: 0.9935
+Epoch 10/10
+938/938 - 3s - 3ms/step - accuracy: 0.6359 - loss: 0.9766
+Epoch 1/10
+938/938 - 7s - 7ms/step - accuracy: 0.4723 - loss: 1.3598
+Epoch 2/10
+938/938 - 6s - 7ms/step - accuracy: 0.5912 - loss: 1.0915
+Epoch 3/10
+938/938 - 6s - 7ms/step - accuracy: 0.6369 - loss: 0.9756
+Epoch 4/10
+938/938 - 6s - 7ms/step - accuracy: 0.6708 - loss: 0.8953
+Epoch 5/10
+938/938 - 6s - 7ms/step - accuracy: 0.6970 - loss: 0.8285
+Epoch 6/10
+938/938 - 6s - 7ms/step - accuracy: 0.7205 - loss: 0.7689
+Epoch 7/10
+938/938 - 6s - 7ms/step - accuracy: 0.7421 - loss: 0.7155
+Epoch 8/10
+938/938 - 6s - 7ms/step - accuracy: 0.7594 - loss: 0.6685
+Epoch 9/10
+938/938 - 6s - 7ms/step - accuracy: 0.7786 - loss: 0.6239
+Epoch 10/10
+938/938 - 6s - 7ms/step - accuracy: 0.7936 - loss: 0.5836
+Small network: 17622 parameters, accuracy 0.602
+Large network: 84294 parameters, accuracy 0.624
